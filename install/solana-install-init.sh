@@ -70,7 +70,7 @@ main() {
       _ostype=unknown-linux-gnu
       ;;
     Darwin)
-      if [[ $_cputype = arm64 ]]; then
+      if [ "$_cputype" = arm64 ]; then
         _cputype=aarch64
       fi
       _ostype=apple-darwin
